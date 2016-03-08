@@ -1,3 +1,5 @@
-Welcome to the documentationArchive wiki!
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-Put old junk that nobody will PROBABLY ever want here....
+## Welcome to the documentationArchive wiki!
+
+This contains old documentation that is not really used but that we don't want to delete.
