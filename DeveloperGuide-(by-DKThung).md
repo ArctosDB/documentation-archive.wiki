@@ -1,4 +1,4 @@
-_Originally posted by DK Thung, 4 Aug 2010._ (computer programming student at Museum of Vertebrate Zoology, UC Berkeley)
+_Originally posted by DK Thung, 4 Aug 2010 (computer programming student at Museum of Vertebrate Zoology, UC Berkeley)._ 
 
 If you make a change, please do not remove helpful information: only make it better or more up to date.
 ### Glossary
